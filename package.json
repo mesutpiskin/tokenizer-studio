@@ -1,0 +1,176 @@
+{
+  "name": "tokenlens",
+  "displayName": "TokenLens — AI Tokenizer Viewer, Inspector & Encoder/Decoder",
+  "description": "Inspect, search, group, sort, encode, and decode LLM & AI tokenizer files in VS Code. Supports Hugging Face tokenizer.json, Tiktoken & Llama 3 base64 tokenizer.model, SentencePiece protobuf (.model/.spm), BPE vocab.json/merges.txt, and WordPiece vocab.txt.",
+  "version": "1.0.0",
+  "publisher": "mesutpiskin",
+  "license": "MIT",
+  "author": {
+    "name": "Mesut Piskin",
+    "email": "mesutpiskin@outlook.com",
+    "url": "https://github.com/mesutpiskin"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mesutpiskin/tokenlens.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mesutpiskin/tokenlens/issues"
+  },
+  "homepage": "https://github.com/mesutpiskin/tokenlens#readme",
+  "icon": "media/icon.png",
+  "galleryBanner": {
+    "color": "#0F172A",
+    "theme": "dark"
+  },
+  "categories": [
+    "Visualization",
+    "Machine Learning",
+    "Data Science",
+    "Other"
+  ],
+  "keywords": [
+    "tokenizer",
+    "llm",
+    "ai",
+    "bpe",
+    "tiktoken",
+    "sentencepiece",
+    "huggingface",
+    "tokenizer.json",
+    "tokenizer.model",
+    "wordpiece",
+    "unigram",
+    "vocab",
+    "nlp",
+    "encode",
+    "decode",
+    "llama",
+    "gpt",
+    "bert",
+    "token-inspector"
+  ],
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "main": "./dist/extension.js",
+  "activationEvents": [
+    "onCustomEditor:tokenlens.viewer",
+    "onCustomEditor:tokenlens.viewerOption",
+    "onCommand:tokenlens.openFile",
+    "onCommand:tokenlens.openActiveFile"
+  ],
+  "contributes": {
+    "customEditors": [
+      {
+        "viewType": "tokenlens.viewer",
+        "displayName": "TokenLens Inspector",
+        "priority": "default",
+        "selector": [
+          {
+            "filenamePattern": "*.tiktoken"
+          },
+          {
+            "filenamePattern": "*.spm"
+          },
+          {
+            "filenamePattern": "*.bpe"
+          },
+          {
+            "filenamePattern": "*tokenizer*.model"
+          },
+          {
+            "filenamePattern": "*spiece*.model"
+          },
+          {
+            "filenamePattern": "*sentencepiece*.model"
+          }
+        ]
+      },
+      {
+        "viewType": "tokenlens.viewerOption",
+        "displayName": "TokenLens Inspector",
+        "priority": "option",
+        "selector": [
+          {
+            "filenamePattern": "*tokenizer*.json"
+          },
+          {
+            "filenamePattern": "token.json"
+          },
+          {
+            "filenamePattern": "tokens.json"
+          },
+          {
+            "filenamePattern": "vocab.json"
+          },
+          {
+            "filenamePattern": "encoder.json"
+          },
+          {
+            "filenamePattern": "vocab.txt"
+          },
+          {
+            "filenamePattern": "merges.txt"
+          },
+          {
+            "filenamePattern": "added_tokens.json"
+          },
+          {
+            "filenamePattern": "special_tokens_map.json"
+          },
+          {
+            "filenamePattern": "tokenizer_config.json"
+          },
+          {
+            "filenamePattern": "*.model"
+          }
+        ]
+      }
+    ],
+    "commands": [
+      {
+        "command": "tokenlens.openFile",
+        "title": "TokenLens: Open Tokenizer File",
+        "icon": "$(symbol-key)"
+      },
+      {
+        "command": "tokenlens.openActiveFile",
+        "title": "TokenLens: Inspect Active File",
+        "icon": "$(search-view-icon)"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "command": "tokenlens.openFile",
+          "group": "navigation@99",
+          "when": "resourceExtname == .json || resourceExtname == .model || resourceExtname == .tiktoken || resourceExtname == .txt || resourceExtname == .spm || resourceExtname == .bpe"
+        }
+      ],
+      "editor/title": [
+        {
+          "command": "tokenlens.openActiveFile",
+          "group": "navigation",
+          "when": "resourceExtname == .json || resourceExtname == .model || resourceExtname == .tiktoken || resourceExtname == .txt || resourceExtname == .spm || resourceExtname == .bpe"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "compile": "node esbuild.js",
+    "watch": "node esbuild.js --watch",
+    "package": "node esbuild.js --production",
+    "typecheck": "tsc --noEmit",
+    "test": "node esbuild.js --tests && node --test dist-test/*.test.js",
+    "vsix": "npm run package && npx @vscode/vsce package",
+    "vscode:prepublish": "npm run package"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/vscode": "^1.85.0",
+    "@vscode/vsce": "^3.2.2",
+    "esbuild": "^0.24.2",
+    "typescript": "^5.7.2"
+  }
+}
