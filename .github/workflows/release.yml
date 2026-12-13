@@ -55,7 +55,7 @@ jobs:
       - name: Upload VSIX artifact
         uses: actions/upload-artifact@v4
         with:
-          name: tokenlens-${{ steps.release_meta.outputs.tag }}
+          name: tokenizer-studio-${{ steps.release_meta.outputs.tag }}
           path: "*.vsix"
 
       - name: Create GitHub Release and attach VSIX
@@ -68,7 +68,7 @@ jobs:
             gh release upload "$TAG" "$VSIX" --clobber
           else
             gh release create "$TAG" "$VSIX" \
-              --title "TokenLens ${TAG}" \
+              --title "Tokenizer Studio ${TAG}" \
               --generate-notes
           fi
 

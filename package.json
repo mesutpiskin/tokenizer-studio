@@ -1,6 +1,6 @@
 {
-  "name": "tokenlens",
-  "displayName": "TokenLens — AI Tokenizer Viewer, Inspector & Encoder/Decoder",
+  "name": "tokenizer-studio",
+  "displayName": "Tokenizer Studio — AI & LLM Tokenizer Viewer, Inspector & Encoder/Decoder",
   "description": "Inspect, search, group, sort, encode, and decode LLM & AI tokenizer files in VS Code. Supports Hugging Face tokenizer.json, Tiktoken & Llama 3 base64 tokenizer.model, SentencePiece protobuf (.model/.spm), BPE vocab.json/merges.txt, and WordPiece vocab.txt.",
   "version": "1.0.0",
   "publisher": "mesutpiskin",
@@ -12,12 +12,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/mesutpiskin/tokenlens.git"
+    "url": "https://github.com/mesutpiskin/tokenizer-studio.git"
   },
   "bugs": {
-    "url": "https://github.com/mesutpiskin/tokenlens/issues"
+    "url": "https://github.com/mesutpiskin/tokenizer-studio/issues"
   },
-  "homepage": "https://github.com/mesutpiskin/tokenlens#readme",
+  "homepage": "https://github.com/mesutpiskin/tokenizer-studio#readme",
   "icon": "media/icon.png",
   "galleryBanner": {
     "color": "#0F172A",
@@ -55,16 +55,16 @@
   },
   "main": "./dist/extension.js",
   "activationEvents": [
-    "onCustomEditor:tokenlens.viewer",
-    "onCustomEditor:tokenlens.viewerOption",
-    "onCommand:tokenlens.openFile",
-    "onCommand:tokenlens.openActiveFile"
+    "onCustomEditor:tokenizerStudio.viewer",
+    "onCustomEditor:tokenizerStudio.viewerOption",
+    "onCommand:tokenizerStudio.openFile",
+    "onCommand:tokenizerStudio.openActiveFile"
   ],
   "contributes": {
     "customEditors": [
       {
-        "viewType": "tokenlens.viewer",
-        "displayName": "TokenLens Inspector",
+        "viewType": "tokenizerStudio.viewer",
+        "displayName": "Tokenizer Studio",
         "priority": "default",
         "selector": [
           {
@@ -84,14 +84,7 @@
           },
           {
             "filenamePattern": "*sentencepiece*.model"
-          }
-        ]
-      },
-      {
-        "viewType": "tokenlens.viewerOption",
-        "displayName": "TokenLens Inspector",
-        "priority": "option",
-        "selector": [
+          },
           {
             "filenamePattern": "*tokenizer*.json"
           },
@@ -121,7 +114,14 @@
           },
           {
             "filenamePattern": "tokenizer_config.json"
-          },
+          }
+        ]
+      },
+      {
+        "viewType": "tokenizerStudio.viewerOption",
+        "displayName": "Tokenizer Studio",
+        "priority": "option",
+        "selector": [
           {
             "filenamePattern": "*.model"
           }
@@ -130,27 +130,27 @@
     ],
     "commands": [
       {
-        "command": "tokenlens.openFile",
-        "title": "TokenLens: Open Tokenizer File",
+        "command": "tokenizerStudio.openFile",
+        "title": "Tokenizer Studio: Open Tokenizer File",
         "icon": "$(symbol-key)"
       },
       {
-        "command": "tokenlens.openActiveFile",
-        "title": "TokenLens: Inspect Active File",
+        "command": "tokenizerStudio.openActiveFile",
+        "title": "Tokenizer Studio: Inspect Active File",
         "icon": "$(search-view-icon)"
       }
     ],
     "menus": {
       "explorer/context": [
         {
-          "command": "tokenlens.openFile",
+          "command": "tokenizerStudio.openFile",
           "group": "navigation@99",
           "when": "resourceExtname == .json || resourceExtname == .model || resourceExtname == .tiktoken || resourceExtname == .txt || resourceExtname == .spm || resourceExtname == .bpe"
         }
       ],
       "editor/title": [
         {
-          "command": "tokenlens.openActiveFile",
+          "command": "tokenizerStudio.openActiveFile",
           "group": "navigation",
           "when": "resourceExtname == .json || resourceExtname == .model || resourceExtname == .tiktoken || resourceExtname == .txt || resourceExtname == .spm || resourceExtname == .bpe"
         }

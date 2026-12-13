@@ -1,4 +1,4 @@
-# Contributing to TokenLens
+# Contributing to Tokenizer Studio
 
 Contributions are welcome! Feel free to open an issue or submit a pull request.
 

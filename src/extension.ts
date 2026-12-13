@@ -25,13 +25,13 @@ export function activate(context: vscode.ExtensionContext): void {
 
   context.subscriptions.push(
     vscode.commands.registerCommand(
-      "tokenlens.openFile",
+      "tokenizerStudio.openFile",
       async (uri?: vscode.Uri) => {
         let targetUri = uri;
         if (!targetUri) {
           const picked = await vscode.window.showOpenDialog({
             canSelectMany: false,
-            openLabel: "Inspect with TokenLens",
+            openLabel: "Inspect with Tokenizer Studio",
             filters: {
               "Tokenizer Files": [
                 "json",
@@ -56,11 +56,11 @@ export function activate(context: vscode.ExtensionContext): void {
       }
     ),
 
-    vscode.commands.registerCommand("tokenlens.openActiveFile", async () => {
+    vscode.commands.registerCommand("tokenizerStudio.openActiveFile", async () => {
       const activeUri = vscode.window.activeTextEditor?.document.uri;
       if (!activeUri) {
         vscode.window.showWarningMessage(
-          "TokenLens: Open a tokenizer file first, or run 'TokenLens: Open Tokenizer File'."
+          "Tokenizer Studio: Open a tokenizer file first, or run 'Tokenizer Studio: Open Tokenizer File'."
         );
         return;
       }

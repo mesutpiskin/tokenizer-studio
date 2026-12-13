@@ -26,8 +26,8 @@ class TokenizerDocument implements vscode.CustomDocument {
 export class TokenizerEditorProvider
   implements vscode.CustomReadonlyEditorProvider<TokenizerDocument>
 {
-  public static readonly viewTypeDefault = "tokenlens.viewer";
-  public static readonly viewTypeOption = "tokenlens.viewerOption";
+  public static readonly viewTypeDefault = "tokenizerStudio.viewer";
+  public static readonly viewTypeOption = "tokenizerStudio.viewerOption";
 
   constructor(private readonly context: vscode.ExtensionContext) {}
 
@@ -160,7 +160,7 @@ export class TokenizerEditorProvider
                 Buffer.from(content, "utf-8")
               );
               vscode.window.showInformationMessage(
-                `TokenLens exported ${matched.length.toLocaleString()} tokens to ${path.basename(saveUri.fsPath)}.`
+                `Tokenizer Studio exported ${matched.length.toLocaleString()} tokens to ${path.basename(saveUri.fsPath)}.`
               );
             }
             break;
@@ -196,7 +196,7 @@ export class TokenizerEditorProvider
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src ${webview.cspSource} 'unsafe-inline'; script-src 'nonce-${nonce}';" />
-  <title>TokenLens Inspector</title>
+  <title>Tokenizer Studio</title>
 </head>
 <body>
   <div id="app">

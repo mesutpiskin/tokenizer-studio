@@ -66,7 +66,7 @@ const state: AppState = {
   },
   queryResult: null,
   selectedToken: null,
-  encodeText: "Hello world! Merhaba dünya — AI TokenLens 2026 🚀",
+  encodeText: "Hello world! Merhaba dünya — AI Tokenizer Studio 2026 🚀",
   encodeResult: null,
   decodeInput: "",
   decodeResult: null,
@@ -229,7 +229,7 @@ function renderHeader(meta: TokenizerMetadata): string {
     <header class="tl-header">
       <div>
         <div class="tl-title-row">
-          <span class="tl-logo">TL</span>
+          <span class="tl-logo">TS</span>
           <span class="tl-filename">${escHtml(meta.fileName)}</span>
           <span class="tl-badge">${escHtml(meta.formatLabel)}</span>
         </div>
@@ -1018,7 +1018,7 @@ function bindEvents(): void {
     btn.addEventListener("click", () => {
       const s = btn.dataset.sample;
       if (s === "en") {
-        state.encodeText = "TokenLens inspects BPE, SentencePiece, Tiktoken, and WordPiece vocabularies right inside VS Code.";
+        state.encodeText = "Tokenizer Studio inspects BPE, SentencePiece, Tiktoken, and WordPiece vocabularies right inside VS Code.";
       } else if (s === "tr") {
         state.encodeText = "Merhaba İstanbul! Türkçe karakterler (ç, ğ, ı, ö, ş, ü) nasıl token'lara ayrılıyor?";
       } else if (s === "code") {

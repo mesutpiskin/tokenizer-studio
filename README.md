@@ -1,10 +1,10 @@
-# TokenLens — AI Tokenizer Viewer, Inspector & Encoder/Decoder for VS Code
+# Tokenizer Studio — AI Tokenizer Viewer, Inspector & Encoder/Decoder for VS Code
 
-[![CI & Build VSIX](https://github.com/mesutpiskin/tokenlens/actions/workflows/ci.yml/badge.svg)](https://github.com/mesutpiskin/tokenlens/actions/workflows/ci.yml)
-[![Release VSIX](https://github.com/mesutpiskin/tokenlens/actions/workflows/release.yml/badge.svg)](https://github.com/mesutpiskin/tokenlens/actions/workflows/release.yml)
+[![CI & Build VSIX](https://github.com/mesutpiskin/tokenizer-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/mesutpiskin/tokenizer-studio/actions/workflows/ci.yml)
+[![Release VSIX](https://github.com/mesutpiskin/tokenizer-studio/actions/workflows/release.yml/badge.svg)](https://github.com/mesutpiskin/tokenizer-studio/actions/workflows/release.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-**TokenLens** is an open-source Visual Studio Code extension for **inspecting, searching, grouping, sorting, analyzing, encoding, and decoding AI & LLM tokenizer files** directly inside your editor — with zero native dependencies and fast performance even on 200k+ token vocabularies (Llama 3, GPT-4o `o200k_base`, Qwen, Gemma, Mistral, BERT).
+**Tokenizer Studio** is an open-source Visual Studio Code extension for **inspecting, searching, grouping, sorting, analyzing, encoding, and decoding AI & LLM tokenizer files** directly inside your editor — with zero native dependencies and fast performance even on 200k+ token vocabularies (Llama 3, GPT-4o `o200k_base`, Qwen, Gemma, Mistral, BERT).
 
 ---
 
@@ -34,24 +34,24 @@
 
 ## How to Use
 
-1. **Click any dedicated tokenizer file** (`*.tiktoken`, `*.spm`, `*.bpe`, `tokenizer.model`, `spiece.model`) in the VS Code Explorer to open it automatically in **TokenLens Inspector**.
+1. **Click any dedicated tokenizer file** (`*.tiktoken`, `*.spm`, `*.bpe`, `tokenizer.model`, `spiece.model`) in the VS Code Explorer to open it automatically in **Tokenizer Studio**.
 2. For JSON/TXT tokenizer files (`tokenizer.json`, `vocab.json`, `vocab.txt`, `merges.txt`, `tokenizer_config.json`):
-   - Right-click the file in Explorer → **TokenLens: Open Tokenizer File**, or
-   - Click the **TokenLens** icon in the editor title bar, or
-   - Open the Command Palette (`Cmd+Shift+P` / `Ctrl+Shift+P`) → **TokenLens: Open Tokenizer File**.
+   - Right-click the file in Explorer → **Tokenizer Studio: Open Tokenizer File**, or
+   - Click the **Tokenizer Studio** icon in the editor title bar, or
+   - Open the Command Palette (`Cmd+Shift+P` / `Ctrl+Shift+P`) → **Tokenizer Studio: Open Tokenizer File**.
 
 ---
 
 ## Installation
 
 ### From VS Code Marketplace
-Search for **TokenLens** in the VS Code Extensions view (`Cmd+Shift+X` / `Ctrl+Shift+X`) and click **Install**.
+Search for **Tokenizer Studio** in the VS Code Extensions view (`Cmd+Shift+X` / `Ctrl+Shift+X`) and click **Install**.
 
 ### From GitHub Releases (`.vsix`)
-1. Download the latest `tokenlens-*.vsix` file from [GitHub Releases](https://github.com/mesutpiskin/tokenlens/releases).
+1. Download the latest `tokenizer-studio-*.vsix` file from [GitHub Releases](https://github.com/mesutpiskin/tokenizer-studio/releases).
 2. In VS Code, open the Extensions view → click `...` (More Actions) → **Install from VSIX...**, or run:
    ```bash
-   code --install-extension tokenlens-1.0.0.vsix
+   code --install-extension tokenizer-studio-1.0.0.vsix
    ```
 
 ---
@@ -59,8 +59,8 @@ Search for **TokenLens** in the VS Code Extensions view (`Cmd+Shift+X` / `Ctrl+S
 ## Development
 
 ```bash
-git clone https://github.com/mesutpiskin/tokenlens.git
-cd tokenlens
+git clone https://github.com/mesutpiskin/tokenizer-studio.git
+cd tokenizer-studio
 npm install
 npm run typecheck
 npm test
