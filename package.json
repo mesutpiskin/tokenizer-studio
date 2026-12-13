@@ -1,7 +1,7 @@
 {
   "name": "tokenizer-studio",
   "displayName": "Tokenizer Studio",
-  "description": "Inspect, search, group, sort, encode, and decode AI tokenizer files (BPE, SentencePiece, Tiktoken, WordPiece, Unigram) directly in VS Code.",
+  "description": "Inspect, search, group, sort, encode, and decode BPE, SentencePiece, and WordPiece vocabulary files.",
   "version": "1.0.0",
   "publisher": "mesutpiskin",
   "license": "MIT",
@@ -12,7 +12,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/mesutpiskin/tokenizer-studio.git"
+    "url": "https://github.com/mesutpiskin/tokenizer-studio"
   },
   "bugs": {
     "url": "https://github.com/mesutpiskin/tokenizer-studio/issues"
@@ -32,8 +32,8 @@
     "tokenizer",
     "bpe",
     "sentencepiece",
-    "nlp",
-    "llm"
+    "wordpiece",
+    "nlp"
   ],
   "engines": {
     "vscode": "^1.85.0"
@@ -72,12 +72,6 @@
           },
           {
             "filenamePattern": "*tokenizer*.json"
-          },
-          {
-            "filenamePattern": "token.json"
-          },
-          {
-            "filenamePattern": "tokens.json"
           },
           {
             "filenamePattern": "vocab.json"
