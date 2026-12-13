@@ -1,0 +1,21 @@
+.vscodeignore
+  s_c83e3159b5b992::t_e4d5d38561662c 14
+package.json
+  s_c83e3159b5b992::t_06a97d61e7a405 3-4,29,36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "64099092b15d5ce18dc3aa45dbbeb9fd22f574ed",
+  "prompts": {},
+  "sessions": {
+    "s_c83e3159b5b992": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f2f-8ae4-7003-bf34-c9d1b075f9d1",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Mesut Piskin <mesutpiskin@outlook.com>"
+    }
+  }
+}
