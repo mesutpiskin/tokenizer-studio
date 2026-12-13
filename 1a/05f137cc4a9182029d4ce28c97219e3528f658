@@ -1,0 +1,23 @@
+CHANGELOG.md
+  s_c83e3159b5b992::t_488949ee2deb19 3,5-8
+README.md
+  s_c83e3159b5b992::t_16964117b25442 1,3,5,7-11,13,15-22,24,26-28,36,41
+package.json
+  s_c83e3159b5b992::t_8c340f34e052a8 4,15,35-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1a05f137cc4a9182029d4ce28c97219e3528f658",
+  "prompts": {},
+  "sessions": {
+    "s_c83e3159b5b992": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f2f-8ae4-7003-bf34-c9d1b075f9d1",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Mesut Piskin <mesutpiskin@outlook.com>"
+    }
+  }
+}
