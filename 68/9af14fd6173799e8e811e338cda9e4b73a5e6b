@@ -1,0 +1,73 @@
+.github/workflows/ci.yml
+  s_c83e3159b5b992::t_ef18cee04391a8 1-42
+.github/workflows/release.yml
+  s_c83e3159b5b992::t_95d9fdd4290311 1-84
+.gitignore
+  s_c83e3159b5b992::t_ec08cd36dfe0cd 1-6
+.vscodeignore
+  s_c83e3159b5b992::t_cf2d631bcf62ce 1-13
+CHANGELOG.md
+  s_c83e3159b5b992::t_9b3620a904bcc8 1-10
+CONTRIBUTING.md
+  s_c83e3159b5b992::t_f1bf952b081509 1-18
+LICENSE
+  s_c83e3159b5b992::t_17032384b3c38e 1-21
+README.md
+  s_c83e3159b5b992::t_978c4673557222 1-89
+esbuild.js
+  s_c83e3159b5b992::t_5f3446fc0c0b15 1-68
+media/icon.svg
+  s_c83e3159b5b992::t_55cf5fe7a2d49f 1-26
+package-lock.json
+  s_c83e3159b5b992::t_b7c21c36e0e88b 1-4395
+package.json
+  s_c83e3159b5b992::t_2ef831ce154e68 1-176
+src/engine/codec.ts
+  s_c83e3159b5b992::t_f0f6de8eddb166 1-588
+src/engine/query.ts
+  s_c83e3159b5b992::t_4c2c72ce137bed 1-408
+src/extension.ts
+  s_c83e3159b5b992::t_65d7d6f498ab80 1-78
+src/parsers/classifier.ts
+  s_c83e3159b5b992::t_3c738e032e92f2 1-146
+src/parsers/gpt2Bytes.ts
+  s_c83e3159b5b992::t_ef959a1427c9e5 1-83
+src/parsers/hfTokenizer.ts
+  s_c83e3159b5b992::t_c2524fc8ba94a7 1-230
+src/parsers/index.ts
+  s_c83e3159b5b992::t_b109cdd4ddc7c8 1-119
+src/parsers/sentencepiece.ts
+  s_c83e3159b5b992::t_c6622f1656c4d6 1-341
+src/parsers/tiktoken.ts
+  s_c83e3159b5b992::t_6e9d86ffefdc74 1-85
+src/parsers/vocabFiles.ts
+  s_c83e3159b5b992::t_986885414cfb1e 1-342
+src/provider/tokenizerEditorProvider.ts
+  s_c83e3159b5b992::t_6997953975dca0 1-218
+src/types.ts
+  s_c83e3159b5b992::t_ee73a863c366db 1-131
+src/webview/main.ts
+  s_c83e3159b5b992::t_43d039a7cb0049 1-1112
+src/webview/styles.ts
+  s_c83e3159b5b992::t_550d06ebed66ab 1-653
+test/tokenlens.test.ts
+  s_c83e3159b5b992::t_16422baa5893fe 1-239
+tsconfig.json
+  s_c83e3159b5b992::t_ab4dced9eaa96c 1-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "689af14fd6173799e8e811e338cda9e4b73a5e6b",
+  "prompts": {},
+  "sessions": {
+    "s_c83e3159b5b992": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f2f-8ae4-7003-bf34-c9d1b075f9d1",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Mesut Piskin <mesutpiskin@outlook.com>"
+    }
+  }
+}
