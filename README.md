@@ -1,8 +1,5 @@
 # Tokenizer Studio — AI Tokenizer Viewer, Inspector & Encoder/Decoder for VS Code
 
-[![CI & Build VSIX](https://github.com/mesutpiskin/tokenizer-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/mesutpiskin/tokenizer-studio/actions/workflows/ci.yml)
-[![Release VSIX](https://github.com/mesutpiskin/tokenizer-studio/actions/workflows/release.yml/badge.svg)](https://github.com/mesutpiskin/tokenizer-studio/actions/workflows/release.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **Tokenizer Studio** is an open-source Visual Studio Code extension for **inspecting, searching, grouping, sorting, analyzing, encoding, and decoding AI & LLM tokenizer files** directly inside your editor — with zero native dependencies and fast performance even on 200k+ token vocabularies (Llama 3, GPT-4o `o200k_base`, Qwen, Gemma, Mistral, BERT).
 

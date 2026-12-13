@@ -1,7 +1,7 @@
 {
   "name": "tokenizer-studio",
-  "displayName": "Tokenizer Studio — AI & LLM Tokenizer Viewer, Inspector & Encoder/Decoder",
-  "description": "Inspect, search, group, sort, encode, and decode LLM & AI tokenizer files in VS Code. Supports Hugging Face tokenizer.json, Tiktoken & Llama 3 base64 tokenizer.model, SentencePiece protobuf (.model/.spm), BPE vocab.json/merges.txt, and WordPiece vocab.txt.",
+  "displayName": "Tokenizer Studio",
+  "description": "Inspect, search, group, sort, encode, and decode AI tokenizer files (BPE, SentencePiece, Tiktoken, WordPiece, Unigram) directly in VS Code.",
   "version": "1.0.0",
   "publisher": "mesutpiskin",
   "license": "MIT",
@@ -26,29 +26,14 @@
   "categories": [
     "Visualization",
     "Machine Learning",
-    "Data Science",
-    "Other"
+    "Data Science"
   ],
   "keywords": [
     "tokenizer",
-    "llm",
-    "ai",
     "bpe",
-    "tiktoken",
     "sentencepiece",
-    "huggingface",
-    "tokenizer.json",
-    "tokenizer.model",
-    "wordpiece",
-    "unigram",
-    "vocab",
     "nlp",
-    "encode",
-    "decode",
-    "llama",
-    "gpt",
-    "bert",
-    "token-inspector"
+    "llm"
   ],
   "engines": {
     "vscode": "^1.85.0"
